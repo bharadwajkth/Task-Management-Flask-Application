@@ -1,1 +1,0 @@
-# The sensitive data such as Database connection string, secret keys which the app.py files access are stored in this file

@@ -7,8 +7,17 @@
 
 from flask import Flask
 from routes.web import web_bp
+import os
 
 app = Flask(__name__)
+
+app.config.from_pyfile('config.py', silent=True)
+
+try:
+    os.makedirs(app.instance_path)
+except OSError:
+        pass
+
 
 app.register_blueprint(web_bp)
 
